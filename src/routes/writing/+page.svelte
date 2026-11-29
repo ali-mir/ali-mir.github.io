@@ -189,6 +189,17 @@
           october 30th, 2026
         </p>
       </li>
+      <li
+        class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1 sm:gap-4"
+      >
+        <a
+          href="/writing/software_notes/bloom"
+          class="text-[#536c73] font-bold text-lg">bloom filter</a
+        >
+        <p class="text-[#888888] text-sm sm:text-base uppercase tracking-wide">
+          may 29th, 2026
+        </p>
+      </li>
     </ul>
   </div>
 </div>
