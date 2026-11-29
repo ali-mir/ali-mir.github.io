@@ -52,10 +52,6 @@ In contrast to `CPython`, which primarily uses references counting, the Go runti
 
 Altogether, this approach to GC is referred to as “tracing garbage collection”.
 
-### JavaScript
-
-<WIP because this is a long one!>
-
 [^1]: There are actually a few different definitions of the term “runtime”. I’m focusing on language-specific runtimes in this post, but it also can mean the length of a program’s execution, the BigO complexity that affects that execution, or the execution phase of a running program (as opposed to compile time).
 
 [^2]: How literally to read “underneath” here depends on the language. For an interpreted language, the interpreter is the running program and your code is the bytecode it executes. For compiled languages, the runtime is usually linked into your binary by the compilation process and runs alongside your code.
